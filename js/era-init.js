@@ -65,6 +65,7 @@
     const snowModeClass = "snow-mode";
     const decemberMonthIndex = 11;
     const rootElement = document.documentElement;
+    let winterCheckTimer;
 
     function isWinterSeason(referenceDate) {
         return referenceDate.getMonth() === decemberMonthIndex;
@@ -160,11 +161,17 @@
         const nextLocalDay = new Date(referenceDate);
         nextLocalDay.setHours(24, 0, 0, 50);
 
-        window.setTimeout(() => {
-            const currentDate = new Date();
-            applySeasonalState(currentDate, { announce: true });
-            scheduleNextWinterModeCheck(currentDate);
-        }, Math.max(1000, nextLocalDay.getTime() - referenceDate.getTime()));
+        window.clearTimeout(winterCheckTimer);
+        winterCheckTimer = window.setTimeout(
+            refreshWinterMode,
+            Math.max(1000, nextLocalDay.getTime() - referenceDate.getTime())
+        );
+    }
+
+    function refreshWinterMode() {
+        const currentDate = new Date();
+        applySeasonalState(currentDate, { announce: true });
+        scheduleNextWinterModeCheck(currentDate);
     }
 
     window.darioWinterMode = Object.freeze({
@@ -180,4 +187,11 @@
     const initialDate = new Date();
     applySeasonalState(initialDate);
     scheduleNextWinterModeCheck(initialDate);
+
+    window.addEventListener("pageshow", refreshWinterMode);
+    document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) {
+            refreshWinterMode();
+        }
+    });
 })();

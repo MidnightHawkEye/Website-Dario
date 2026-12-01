@@ -1,0 +1,16 @@
+[
+  {
+    "title": "DARIO.exe",
+    "description": "Portfolio & persönliche Projekte",
+    "url": "https://dario-exe.ch/",
+    "accent": "green",
+    "icon": "../assets/favicon/apple-touch-icon.png"
+  },
+  {
+    "title": "Blackridge Technical",
+    "description": "PC-Hardware & IT-Service",
+    "url": "https://blackridge-technical.ch/",
+    "accent": "blue",
+    "icon": "blackridge-favicon.png"
+  }
+]

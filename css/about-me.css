@@ -8,11 +8,17 @@
     gap:80px;
 }
 
-.about-stats{
-    display:flex;
-    flex-direction:column;
-    gap:25px;
-    margin-top:40px;
+.about-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.about-stats > .stat-card {
+    flex: 1 1 15rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 /*--------------------- About Image ---------------------*/
@@ -120,6 +126,7 @@
     color: var(--color-text-muted);
     font-size:.95rem;
     line-height:1.6;
+    text-wrap: pretty;
 }
 
 .stat-card{
@@ -131,6 +138,31 @@
         transform .35s ease,
         box-shadow .35s ease,
         border-color .35s ease;
+}
+
+.about-stats > .stat-card--status {
+    flex-basis: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.65rem;
+    row-gap: 0.15rem;
+    padding: 12px 24px;
+}
+
+.stat-card--status .stat-card-value,
+.stat-card--status .stat-card-description {
+    margin: 0;
+}
+
+.stat-card--status .stat-card-value {
+    font-size: 1rem;
+}
+
+.stat-card--status .stat-card-description {
+    display: flex;
+    align-items: baseline;
+    gap: 0.65rem;
 }
 
 .stat-card:hover{
@@ -170,6 +202,14 @@
     .about-content {
         width: 100%;
         min-width: 0;
+    }
+
+    .about-stats > .stat-card {
+        flex-basis: 100%;
+    }
+
+    .stat-card--status .stat-card-description {
+        line-height: 1.4;
     }
 
     .status-badge {

@@ -39,4 +39,19 @@
         <xhtml:link rel="alternate" hreflang="de-CH" href="https://dario-exe.ch/de/privacy.html" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://dario-exe.ch/privacy.html" />
     </url>
+    <url>
+        <loc>https://dario-exe.ch/links/</loc>
+    </url>
+    <url>
+        <loc>https://dario-exe.ch/legal-notice/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dario-exe.ch/legal-notice/" />
+        <xhtml:link rel="alternate" hreflang="de-CH" href="https://dario-exe.ch/impressum/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dario-exe.ch/legal-notice/" />
+    </url>
+    <url>
+        <loc>https://dario-exe.ch/impressum/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://dario-exe.ch/legal-notice/" />
+        <xhtml:link rel="alternate" hreflang="de-CH" href="https://dario-exe.ch/impressum/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://dario-exe.ch/legal-notice/" />
+    </url>
 </urlset>

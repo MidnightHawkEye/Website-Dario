@@ -10,6 +10,62 @@ nav {
     
 }
 
+.skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 1100;
+    padding: 0.75rem;
+    background: var(--color-background);
+    color: var(--color-accent);
+    border: 1px solid currentColor;
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+html:not(.js-motion) .portfolio-page .era-switcher-desktop,
+html:not(.js-motion) .portfolio-page .era-mobile-item,
+html:not(.js-motion) .portfolio-page .mobile-menu-status,
+html:not(.js-motion) .portfolio-page .menu-toggle {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    html:not(.js-motion) .portfolio-page .site-header nav {
+        flex-wrap: wrap;
+    }
+
+    html:not(.js-motion) .portfolio-page #nav-menu {
+        position: static;
+        flex: 0 0 100%;
+        flex-flow: row wrap;
+        gap: 0 0.75rem;
+        width: auto;
+        height: auto;
+        padding: 0;
+        border: 0;
+        background: none;
+        box-shadow: none;
+        clip-path: none;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    html:not(.js-motion) .portfolio-page #nav-menu li {
+        width: auto;
+    }
+
+    html:not(.js-motion) .portfolio-page #nav-menu a {
+        padding: 0.5rem 0;
+        font-size: 0.875rem;
+        letter-spacing: normal;
+    }
+}
+
 nav ul {
     display:flex;
     list-style:none;

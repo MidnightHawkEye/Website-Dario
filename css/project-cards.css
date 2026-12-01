@@ -11,6 +11,15 @@
     cursor: default;
 }
 
+.project-card--blackridge {
+    margin-top: 1.25rem;
+}
+
+.project-card--blackridge .project-header {
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+}
+
 .project-card::before {
     content: "";
     position: absolute;
@@ -104,6 +113,90 @@
     font-family:monospace;
 }
 
+.project-devlog {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin-top: 1.25rem;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    border: 1px solid rgba(var(--color-accent-rgb), .35);
+    background: rgba(var(--color-accent-rgb), .035);
+}
+
+.project-devlog h3 {
+    margin: 0 0 .35rem;
+    color: var(--color-accent);
+}
+
+.project-devlog p {
+    max-width: 68ch;
+    margin: 0;
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+.project-devlog .project-action-button {
+    width: auto;
+}
+
+.project-hub {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .4rem 1.25rem;
+    margin-top: 1rem;
+    padding: .75rem 1rem;
+    border: 1px solid rgba(var(--color-accent-rgb), .25);
+    background: var(--color-background);
+}
+
+.project-hub h3 {
+    font-size: 1rem;
+}
+
+.project-hub p {
+    margin-top: .25rem;
+    color: var(--color-text-light);
+    line-height: 1.5;
+}
+
+.project-hub-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5em;
+    min-height: 44px;
+    padding-inline: .3em;
+    border-radius: .2rem;
+    color: var(--color-accent);
+    text-underline-offset: .2em;
+}
+
+.project-hub-link:hover {
+    background: rgba(var(--color-accent-rgb), .10);
+}
+
+.project-hub-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+html:not(.js-motion) .project-hub,
+.project-hub:focus-within {
+    opacity: 1;
+    transform: none;
+}
+
+.site-footer .footer-links--with-hub {
+    margin-bottom: .5rem;
+}
+
+.footer-links--with-hub > span {
+    display: inline-block;
+}
+
 /*--------------------- Project Actions ---------------------*/
 
 .project-actions {
@@ -113,6 +206,10 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
     margin-top: 30px;
+}
+
+.project-actions > :only-child {
+    grid-column: 1 / -1;
 }
 
 .project-action-button {
@@ -214,6 +311,10 @@
 }
 
 @media (max-width: 600px) {
+    .project-devlog .project-action-button {
+        width: 100%;
+    }
+
     .project-actions {
         grid-template-columns: 1fr;
     }

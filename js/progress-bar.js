@@ -1,5 +1,6 @@
 const progressBarElement =
 document.getElementById("progress-bar");
+let progressUpdatePending = false;
 
 
 function updateProgressBar() {
@@ -33,7 +34,14 @@ function updateProgressBar() {
 
 
 function requestProgressUpdate() {
-    requestAnimationFrame(updateProgressBar);
+    if (progressUpdatePending) {
+        return;
+    }
+    progressUpdatePending = true;
+    requestAnimationFrame(() => {
+        progressUpdatePending = false;
+        updateProgressBar();
+    });
 }
 
 

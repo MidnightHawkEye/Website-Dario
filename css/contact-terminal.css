@@ -41,6 +41,20 @@
     margin-bottom: 24px;
 }
 
+#contact-form[hidden] {
+    display: none;
+}
+
+#contact-fallback a,
+.contact-privacy-link {
+    color: var(--color-accent);
+}
+
+.contact-privacy-link {
+    align-self: flex-start;
+    text-underline-offset: 0.2em;
+}
+
 .contact-form label {
     display: block;
     margin-bottom: 10px;

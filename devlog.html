@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta
         name="description"
-        content="A retrospective development log of DARIO.exe from the first commit through version 1.5, based on the documented project history."
+        content="Development notes and practical lessons from DARIO.exe and Blackridge Technical."
         data-i18n-content="devlog.metaDescription">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="DEVLOG | DARIO.exe" data-i18n-content="devlog.title">
     <meta
         property="og:description"
-        content="A retrospective development log of DARIO.exe from the first commit through version 1.5, based on the documented project history."
+        content="Development notes and practical lessons from DARIO.exe and Blackridge Technical."
         data-i18n-content="devlog.metaDescription">
     <meta property="og:url" content="https://dario-exe.ch/devlog.html">
     <meta property="og:site_name" content="DARIO.exe">
@@ -41,19 +41,19 @@
     <link rel="alternate" hreflang="de-CH" href="https://dario-exe.ch/de/devlog.html">
     <link rel="alternate" hreflang="x-default" href="https://dario-exe.ch/devlog.html">
 
-    <script src="js/era-init.js?v=1.5.5"></script>
+    <script src="js/era-init.js?v=1.5.6"></script>
     <link rel="stylesheet" href="css/global.css?v=1.4.1">
     <link rel="stylesheet" href="css/nav-bar.css?v=1.4.3">
     <link rel="stylesheet" href="css/devlog.css?v=1.2.6">
 <link rel="stylesheet" href="css/era-theme.css?v=1.4.7">
-    <link rel="stylesheet" href="css/winter-preview.css?v=1.5.14">
+    <link rel="stylesheet" href="css/winter-preview.css?v=1.5.16">
 
     <script src="js/global.js?v=1.2.4" defer></script>
-<script src="js/i18n.js?v=1.5.0" defer></script>
+<script src="js/i18n.js?v=1.5.9" defer></script>
 <script src="js/era-switcher.js?v=1.4.6" defer></script>
     <script src="js/navigation.js?v=1.2.6" defer></script>
     <script src="js/progress-bar.js?v=1.2.2" defer></script>
-    <script src="js/winter-preview.js?v=1.5.7" defer></script>
+    <script src="js/winter-preview.js?v=1.5.8" defer></script>
 </head>
 
 <body class="devlog-body">
@@ -101,7 +101,7 @@
                     data-language="de"
                     lang="de"
                     hreflang="de-CH"
-                    aria-label="Switch to German"
+                    aria-label="DE – Switch to German"
                     data-i18n-aria-label="language.switchToGerman">DE</a>
                 <a
                     class="language-option is-active"
@@ -109,7 +109,7 @@
                     data-language="en"
                     lang="en"
                     hreflang="en"
-                    aria-label="Switch to English"
+                    aria-label="EN – Switch to English"
                     data-i18n-aria-label="language.switchToEnglish"
                     aria-current="page">EN</a>
             </div>
@@ -169,14 +169,10 @@
 
     <main class="devlog-page">
         <section class="devlog-hero" aria-labelledby="devlog-title">
-            <p class="devlog-kicker" data-i18n="devlog.kicker">&gt; VERSION HISTORY</p>
+            <p class="devlog-kicker" data-i18n="devlog.kicker">&gt; PROJECTS &amp; LEARNING</p>
             <h1 id="devlog-title" data-i18n="devlog.heading">DEVLOG</h1>
-            <p class="devlog-intro" data-i18n="devlog.intro">
-                From the first commit through v1.5: the documented milestones, challenges and lessons behind DARIO.exe.
-            </p>
-            <p class="devlog-source-note" data-i18n="devlog.sourceNote">
-                Sources: README, CHANGELOG and documented Git milestones.
-            </p>
+            <p class="devlog-intro" data-i18n="devlog.intro">I use this devlog to record what I learn while building DARIO.exe, Blackridge Technical and other projects.</p>
+            <p class="devlog-source-note" data-i18n="devlog.sourceNote">Based on project documentation, changelogs and Git history.</p>
 
             <div
                 class="devlog-summary"
@@ -190,21 +186,19 @@
                     </strong>
                 </div>
                 <div class="devlog-summary-card">
-                    <span data-i18n="devlog.versionLabel">LATEST RELEASE</span>
-                    <strong>v1.5</strong>
+                    <span data-i18n="devlog.projectsLabel">PROJECTS</span>
+                    <strong data-devlog-project-count>02</strong>
                 </div>
                 <div class="devlog-summary-card">
                     <span data-i18n="devlog.entriesLabel">ENTRIES</span>
-                    <strong data-i18n="devlog.entryCount">08</strong>
+                    <strong data-devlog-entry-count>09</strong>
                 </div>
             </div>
         </section>
 
         <section class="devlog-next" aria-labelledby="next-mission-title">
             <h2 id="next-mission-title" data-i18n="devlog.nextLabel">NEXT MISSION</h2>
-            <strong data-i18n="devlog.next">
-                Collect ideas for version 1.6.
-            </strong>
+            <strong data-i18n="devlog.next">Document new lessons from development, technology and hands-on projects.</strong>
         </section>
 
         <section class="devlog-timeline-section" aria-labelledby="timeline-title">
@@ -213,7 +207,48 @@
             </h2>
 
             <div class="devlog-timeline">
-                <article class="devlog-entry" id="version-1-5">
+                <article class="devlog-entry" id="blackridge-technical" data-devlog-project="blackridge-technical">
+                    <div class="devlog-entry-rail" aria-hidden="true">
+                        <span class="devlog-marker"></span>
+                        <span class="devlog-entry-number">009</span>
+                    </div>
+                    <div class="devlog-entry-card">
+                        <header class="devlog-entry-header">
+                            <time datetime="2026-11-27" data-i18n="devlog.entry9.date">November 27, 2026</time>
+                            <span class="devlog-tag">Blackridge Technical</span>
+                        </header>
+                        <h3 data-i18n="devlog.entry9.title">What I learned building Blackridge Technical</h3>
+                        <p class="devlog-entry-summary" data-i18n="devlog.entry9.summary">Building Blackridge alongside my portfolio taught me how to keep two sites in one repository while giving each a clear purpose and its own design.</p>
+                        <div class="devlog-detail-grid">
+                            <section class="devlog-detail devlog-detail-wide">
+                                <h4 data-i18n="devlog.changesLabel">KEY CHANGES</h4>
+                                <ul class="devlog-change-list">
+                                    <li data-i18n="devlog.entry9.change1">Built Blackridge under its own path and split the growing one-pager into separate pages for services, prices, the founder profile and contact.</li>
+                                    <li data-i18n="devlog.entry9.change2">Added English pages and generated shared FAQ facts from the published service and pricing information.</li>
+                                    <li data-i18n="devlog.entry9.change3">Built a FAQ assistant that matches questions in the browser and links to relevant pages. The contact form handles individual inquiries.</li>
+                                </ul>
+                            </section>
+                            <section class="devlog-detail">
+                                <h4 data-i18n="devlog.challengeLabel">CHALLENGE</h4>
+                                <p data-i18n="devlog.entry9.challenge">As Blackridge grew, visitors needed to find answers quickly, and the service information had to stay consistent across pages, languages and the FAQ assistant.</p>
+                            </section>
+                            <section class="devlog-detail">
+                                <h4 data-i18n="devlog.solutionLabel">SOLUTION</h4>
+                                <p data-i18n="devlog.entry9.solution">Separate pages keep topics easy to reach. Reused layouts, centrally generated FAQ facts and scroll effects that respect reduced motion keep the site easier to maintain and use.</p>
+                            </section>
+                            <section class="devlog-detail">
+                                <h4 data-i18n="devlog.learningLabel">LEARNING</h4>
+                                <p data-i18n="devlog.entry9.learning">Copying the same fact into several places makes later changes easy to miss. I also learned to give visitors a clear route to contact when a prepared answer cannot cover their question.</p>
+                            </section>
+                            <section class="devlog-detail">
+                                <h4 data-i18n="devlog.outlookLabel">OUTLOOK</h4>
+                                <p data-i18n="devlog.entry9.outlook">Keep checking common questions, links between pages and the contact flow as the site grows.</p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="devlog-entry" id="version-1-5" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">008</span>
@@ -258,7 +293,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="version-1-4">
+                <article class="devlog-entry" id="version-1-4" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">007</span>
@@ -303,7 +338,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="version-1-3">
+                <article class="devlog-entry" id="version-1-3" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">006</span>
@@ -347,7 +382,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="lessons-through-1-2">
+                <article class="devlog-entry" id="lessons-through-1-2" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">005</span>
@@ -390,7 +425,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="version-1-2">
+                <article class="devlog-entry" id="version-1-2" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">004</span>
@@ -434,7 +469,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="version-1-1">
+                <article class="devlog-entry" id="version-1-1" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">003</span>
@@ -477,7 +512,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="version-1-0">
+                <article class="devlog-entry" id="version-1-0" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">002</span>
@@ -520,7 +555,7 @@
                     </div>
                 </article>
 
-                <article class="devlog-entry" id="project-start">
+                <article class="devlog-entry" id="project-start" data-devlog-project="dario-exe">
                     <div class="devlog-entry-rail" aria-hidden="true">
                         <span class="devlog-marker"></span>
                         <span class="devlog-entry-number">001</span>
@@ -564,19 +599,23 @@
                 </article>
 
                 <!--
-                    FUTURE DEVLOG ENTRY TEMPLATE — VERSION 1.6+
+                    FUTURE DEVLOG ENTRY TEMPLATE — PROJECT MILESTONES
 
                     1. Copy this complete <article> block into .devlog-timeline.
                     2. Give the entry a unique id and increment the three-digit number.
                     3. Replace "entryX" with the next translation namespace in BOTH
                        language objects inside js/i18n.js.
-                    4. Only publish dates, versions and changes that are documented in
+                    4. Use data-devlog-project with a consistent project ID for a project
+                       entry (e.g. dario-exe). Omit it for general learning entries.
+                    5. Only publish dates, versions and changes that are documented in
                        the project, CHANGELOG or Git history.
+                    6. Run node scripts/build-localized-pages.cjs to update both counters
+                       and regenerate the German pages.
 
-                    <article class="devlog-entry" id="version-X-X">
+                    <article class="devlog-entry" id="project-milestone">
                         <div class="devlog-entry-rail" aria-hidden="true">
                             <span class="devlog-marker"></span>
-                            <span class="devlog-entry-number">008</span>
+                            <span class="devlog-entry-number">010</span>
                         </div>
                         <div class="devlog-entry-card">
                             <header class="devlog-entry-header">
@@ -624,7 +663,6 @@
             <span aria-hidden="true"> • </span>
             <a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
         </p>
-        <p class="footer-version">DARIO.exe v1.5</p>
     </footer>
 </body>
 </html>

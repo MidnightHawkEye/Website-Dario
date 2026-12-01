@@ -1,5 +1,5 @@
 
-const sections = document.querySelectorAll("section");
+const sections = document.querySelectorAll("#hero, section.section[id]");
 const navLinks = document.querySelectorAll(".nav-menu a");
 const logoStatusDotElement =
     document.getElementById("logo-status-dot");
@@ -16,7 +16,7 @@ window.addEventListener("scroll",()=>{
         const sectionTop = section.offsetTop - sectionActivationOffsetPx;
 
             if(window.scrollY >= sectionTop){
-                activeSectionId = section.getAttribute("id");
+                activeSectionId = section.dataset.navSection || section.id;
             }
     });
 

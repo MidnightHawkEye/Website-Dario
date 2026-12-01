@@ -24,7 +24,7 @@
 <script>
     document.documentElement.classList.add("js-motion");
 </script>
-<script src="/js/era-init.js?v=1.5.5"></script>
+<script src="/js/era-init.js?v=1.5.6"></script>
 
 <link
     rel="icon"
@@ -56,37 +56,39 @@
 <link rel="alternate" hreflang="x-default" href="https://dario-exe.ch/">
 
 <link rel="stylesheet" href="/css/global.css?v=1.4.1">
-<link rel="stylesheet" href="/css/animations.css?v=1.2.3">
-<link rel="stylesheet" href="/css/nav-bar.css?v=1.4.3">
-<link rel="stylesheet" href="/css/hero-section.css?v=1.2.2">
-<link rel="stylesheet" href="/css/about-me.css?v=1.2.2">
-<link rel="stylesheet" href="/css/skills.css?v=1.2.3">
-<link rel="stylesheet" href="/css/project-cards.css?v=1.4.0">
-<link rel="stylesheet" href="/css/contact-terminal.css?v=1.2.2">
+<link rel="stylesheet" href="/css/animations.css?v=1.2.4">
+<link rel="stylesheet" href="/css/nav-bar.css?v=1.4.4">
+<link rel="stylesheet" href="/css/hero-section.css?v=1.2.3">
+<link rel="stylesheet" href="/css/about-me.css?v=1.2.3">
+<link rel="stylesheet" href="/css/skills.css?v=1.2.6">
+<link rel="stylesheet" href="/css/project-cards.css?v=1.4.3">
+<link rel="stylesheet" href="/css/contact-terminal.css?v=1.2.3">
 <link rel="stylesheet" href="/css/return-button.css?v=1.2.2">
 <link rel="stylesheet" href="/css/era-theme.css?v=1.4.9">
 <link rel="stylesheet" href="/css/system-decryption.css?v=1.5.0">
-<link rel="stylesheet" href="/css/winter-preview.css?v=1.5.14">
+<link rel="stylesheet" href="/css/winter-preview.css?v=1.5.16">
 
 <script src="/js/global.js?v=1.2.4" defer></script>
 <script src="/js/interaction-effects.js?v=1.4.2" defer></script>
-<script src="/js/i18n.js?v=1.5.0" defer></script>
+<script src="/js/i18n.js?v=1.5.14" defer></script>
 <script src="/js/era-switcher.js?v=1.4.6" defer></script>
-<script src="/js/motion-animations.js?v=1.2.2" defer></script>
-<script src="/js/loader.js?v=1.2.2" defer></script>
+<script src="/js/motion-animations.js?v=1.2.4" defer></script>
+<script src="/js/loader.js?v=1.2.3" defer></script>
 <script src="/js/matrix.js?v=1.5.0" defer></script>
 <script src="/js/system-decryption.js?v=1.4.9" defer></script>
-<script src="/js/navigation.js?v=1.2.6" defer></script>
+<script src="/js/navigation.js?v=1.2.8" defer></script>
 <script src="/js/particles.js?v=1.5.3" defer></script>
-<script src="/js/progress-bar.js?v=1.2.2" defer></script>
-<script src="/js/return-button.js?v=1.2.2" defer></script>
+<script src="/js/progress-bar.js?v=1.2.3" defer></script>
+<script src="/js/return-button.js?v=1.2.3" defer></script>
 <script src="/js/scroll-animation.js?v=1.2.2" defer></script>
-<script src="/js/spam-protection.js?v=1.2.2" defer></script>
+<script src="/js/spam-protection.js?v=1.2.4" defer></script>
 <script src="/js/typing-text.js?v=1.2.2" defer></script>
-<script src="/js/winter-preview.js?v=1.5.7" defer></script>
+<script src="/js/winter-preview.js?v=1.5.8" defer></script>
 
+<noscript><style>#loader { display: none; }</style></noscript>
 </head>
-<body>
+<body class="portfolio-page">
+<a class="skip-link" href="#main-content" data-i18n="nav.skip">Zum Inhalt springen</a>
 <div class="matrix-background"></div>
 
 <!--------------------- Loader --------------------->
@@ -139,7 +141,7 @@
                 data-language="de"
                 lang="de"
                 hreflang="de-CH"
-                aria-label="Auf Deutsch wechseln"
+                aria-label="DE – Auf Deutsch wechseln"
                 data-i18n-aria-label="language.switchToGerman" aria-current="page">DE</a>
             <a
                 class="language-option"
@@ -147,7 +149,7 @@
                 data-language="en"
                 lang="en"
                 hreflang="en"
-                aria-label="Auf Englisch wechseln"
+                aria-label="EN – Auf Englisch wechseln"
                 data-i18n-aria-label="language.switchToEnglish">EN</a>
         </div>
         <button
@@ -164,8 +166,8 @@
         <div class="mobile-menu-overlay"></div>
         <ul id="nav-menu" class="nav-menu">
             <li><a href="#about" data-i18n="nav.about">Über mich</a></li>
-            <li><a href="#skills" data-i18n="nav.skills">Fähigkeiten</a></li>
             <li><a href="#projects" data-i18n="nav.projects">Projekte</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Fähigkeiten</a></li>
             <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
             <li class="era-mobile-item">
                 <span class="era-mobile-label" data-i18n="era.mobileLabel">ZEITMASCHINE</span>
@@ -201,6 +203,7 @@
     <div id="progress-bar"></div>
 </header>
 
+<main id="main-content" tabindex="-1">
 <!--------------------- Hero --------------------->
 
 <section id="hero" class="hero">
@@ -212,7 +215,7 @@
             <span id="hero-terminal-output"></span>
             <span class="hero-terminal-cursor">█</span>
         </div>
-        <button class="hero-button" onclick="scrollToSection('about')" data-i18n="hero.enter">&gt; SYSTEM BETRETEN</button>
+        <a class="hero-button" href="#about" data-i18n="hero.enter">&gt; SYSTEM BETRETEN</a>
         <p class="hero-motto">
             <span data-i18n="hero.mottoBuilding">Systeme bauen</span><span class="accent-punctuation">.</span><br>
             <span data-i18n="hero.mottoBreaking">Grenzen überwinden</span><span class="accent-punctuation">.</span><br>
@@ -250,21 +253,9 @@
         <h2 data-i18n="about.heading">Wer bin ich?</h2>
         <br>
 
-    <p>
-        <span data-i18n="about.introRole">Fachspezialist für industrielle Automation</span>
+    <p data-i18n="about.workIntro">Ich bin Fachspezialist für industrielle Automation und kümmere mich um die Instandhaltung von Steuerungssystemen in Industrieanlagen.</p>
         <br>
-        <span data-i18n="about.introWork">und entwickle Steuerungssysteme in realen Industrieumgebungen.</span>
-    </p>
-        <br>
-    <p>
-        <span data-i18n="about.transitioning">Derzeit auf dem Weg in die Bereiche</span>
-        <br>
-        <span data-i18n="about.software">Software Engineering,</span>
-        <br>
-        <span data-i18n="about.cybersecurity">Cybersecurity</span>
-        <br>
-        <span data-i18n="about.products">und Entwicklung eigener digitaler Produkte.</span>
-    </p>
+    <p data-i18n="about.learningIntro">In meinen eigenen Webprojekten vertiefe ich meine Kenntnisse in der Softwareentwicklung. Mein aktueller Lernschwerpunkt ist Cybersecurity.</p>
         <br>
     <p>
         <span data-i18n="about.code">Jede Codezeile</span>
@@ -273,213 +264,26 @@
     </p>
         <div class="about-stats">
             <div class="stat-card">
-                <h3 data-i18n="about.currentProject">AKTUELLES PROJEKT</h3>
-                <p class="stat-card-value">DARIO.exe</p>
-                <p class="stat-card-description" data-i18n="about.brand">Aufbau meiner persönlichen Marke.</p>
+                <h3 data-i18n="about.latestMilestone">LETZTER MEILENSTEIN</h3>
+                <p class="stat-card-value" data-i18n="about.milestoneName">Blackridge Technical</p>
+                <p class="stat-card-description" data-i18n="about.milestoneDescription">Version 1.0 veröffentlicht.</p>
             </div>
             <div class="stat-card">
-                <h3 data-i18n="about.currentFocus">AKTUELLER FOKUS</h3>
-                <p class="stat-card-value">Software Engineering</p>
-                <p class="stat-card-description">JavaScript • HTML • CSS</p>
+                <h3 data-i18n="about.currentFocus">AKTUELLER SCHWERPUNKT</h3>
+                <p class="stat-card-value" data-i18n="about.focusTitle">Cybersecurity</p>
+                <p class="stat-card-description" data-i18n="about.focusDescription">Netzwerksicherheit • Linux • Web Security</p>
             </div>
-            <div class="stat-card">
-                <h3 data-i18n="about.statusLabel">STATUS</h3>
+            <div class="stat-card stat-card--status">
+                <span class="visually-hidden" data-i18n="about.statusLabel">STATUS</span>
                 <p class="stat-card-value" data-i18n="about.learning">∞ Lernen</p>
-                <p class="stat-card-description" data-i18n="about.daily">Jeden Tag einen Schritt.</p>
+                <p class="stat-card-description">
+                    <span aria-hidden="true">·</span>
+                    <span data-i18n="about.daily">Jeden Tag einen Schritt.</span>
+                </p>
             </div>
         </div>
        
     </div>
-</section>
-
-<!--------------------- Skills --------------------->
-
-<section id="skills" class="section">
-
-    <div class="section-heading reveal-fade-up">
-        <p class="section-label" data-i18n="skills.label">SYSTEMANALYSE</p>
-        <h2 data-i18n="skills.heading">SYSTEMKOMPETENZEN</h2>
-    </div>
-
-    <div class="skills-grid">
-
-        <!-- HTML & CSS -->
-        <article class="skill-card reveal-zoom">
-
-            <div class="skill-card-header">
-                <span class="skill-number">01</span>
-                <div class="skill-status">
-                    <span class="skill-status-dot"></span><span data-i18n="skills.online">ONLINE</span>
-                </div>
-            </div>
-
-            <h3>HTML & CSS</h3>
-            <p class="skill-description" data-i18n="skills.htmlDescription">Erstellung sauberer, responsiver und barrierearmer Weboberflächen mit semantischem HTML und modernem CSS.</p>
-
-            <div class="skill-divider"></div>
-            <div class="skill-data">
-                <span data-i18n="skills.proficiency">KENNTNISSTAND</span>
-                <strong>60%</strong>
-            </div>
-
-            <div class="skill-bar">
-                <div class="skill-fill" style="--skill-level: 60%;"></div>
-            </div>
-
-            <div class="skill-focus">
-                <span data-i18n="skills.focus">AKTUELLER FOKUS</span>
-                <p data-i18n="skills.htmlFocus">Layouts, Struktur und visuelle Konsistenz</p>
-            </div>
-
-        </article>
-
-        <article class="skill-card reveal-zoom">
-
-            <div class="skill-card-header">
-                <span class="skill-number">02</span>
-                <div class="skill-status">
-                    <span class="skill-status-dot"></span><span data-i18n="skills.learning">LERNEND</span>
-                </div>
-            </div>
-
-            <h3>JavaScript</h3>
-            <p class="skill-description" data-i18n="skills.jsDescription">Entwicklung interaktiver Erlebnisse, dynamischer Funktionen und browserbasierter Systeme.</p>
-
-            <div class="skill-divider"></div>
-            <div class="skill-data">
-                <span data-i18n="skills.proficiency">KENNTNISSTAND</span>
-                <strong>35%</strong>
-            </div>
-
-            <div class="skill-bar">
-                <div class="skill-fill" style="--skill-level: 35%;"></div>
-            </div>
-
-            <div class="skill-focus">
-                <span data-i18n="skills.focus">AKTUELLER FOKUS</span>
-                <p data-i18n="skills.jsFocus">DOM-Manipulation, Funktionen und Anwendungslogik</p>
-            </div>
-
-        </article>
-
-        <article class="skill-card reveal-zoom">
-
-            <div class="skill-card-header">
-                <span class="skill-number">03</span>
-                <div class="skill-status">
-                    <span class="skill-status-dot"></span><span data-i18n="skills.active">AKTIV</span>
-                </div>
-            </div>
-
-            <h3 data-i18n="skills.responsiveTitle">Responsives Webdesign</h3>
-            <p class="skill-description" data-i18n="skills.responsiveDescription">Optimierung von Layouts und Oberflächen für Desktop, Tablet und Mobilgeräte.</p>
-
-            <div class="skill-divider"></div>
-            <div class="skill-data">
-                <span data-i18n="skills.proficiency">KENNTNISSTAND</span>
-                <strong>45%</strong>
-            </div>
-
-            <div class="skill-bar">
-                <div class="skill-fill" style="--skill-level: 45%;"></div>
-            </div>
-
-            <div class="skill-focus">
-                <span data-i18n="skills.focus">AKTUELLER FOKUS</span>
-                <p data-i18n="skills.responsiveFocus">Flexible Raster, Media Queries und mobile Navigation</p>
-            </div>
-
-        </article>
-
-        <article class="skill-card reveal-zoom">
-
-            <div class="skill-card-header">
-                <span class="skill-number">04</span>
-                <div class="skill-status">
-                    <span class="skill-status-dot"></span><span data-i18n="skills.active">AKTIV</span>
-                </div>
-            </div>
-
-            <h3>UI / UX Design</h3>
-            <p class="skill-description" data-i18n="skills.uxDescription">Gestaltung intuitiver Oberflächen mit klarer Struktur, Konsistenz und Fokus auf die Benutzer.</p>
-
-            <div class="skill-divider"></div>
-            <div class="skill-data">
-                <span data-i18n="skills.proficiency">KENNTNISSTAND</span>
-                <strong>45%</strong>
-            </div>
-
-            <div class="skill-bar">
-                <div class="skill-fill" style="--skill-level: 45%;"></div>
-            </div>
-
-            <div class="skill-focus">
-                <span data-i18n="skills.focus">AKTUELLER FOKUS</span>
-                <p data-i18n="skills.uxFocus">Visuelle Hierarchie, Navigation und Benutzerfeedback</p>
-            </div>
-
-        </article>
-
-        <article class="skill-card reveal-zoom">
-
-            <div class="skill-card-header">
-                <span class="skill-number">05</span>
-                <div class="skill-status">
-                    <span class="skill-status-dot"></span><span data-i18n="skills.active">AKTIV</span>
-                </div>
-            </div>
-
-            <h3 data-i18n="skills.animationsTitle">UI-Animationen</h3>
-            <p class="skill-description" data-i18n="skills.animationsDescription">Entwicklung flüssiger Bewegungen, Übergänge und aussagekräftiger visueller Rückmeldungen.</p>
-
-            <div class="skill-divider"></div>
-            <div class="skill-data">
-                <span data-i18n="skills.proficiency">KENNTNISSTAND</span>
-                <strong>50%</strong>
-            </div>
-
-            <div class="skill-bar">
-                <div class="skill-fill" style="--skill-level: 50%;"></div>
-            </div>
-
-            <div class="skill-focus">
-                <span data-i18n="skills.focus">AKTUELLER FOKUS</span>
-                <p data-i18n="skills.animationsFocus">Canvas-Effekte, Scroll-Reveals und Mikrointeraktionen</p>
-            </div>
-
-        </article>
-
-        <article class="skill-card reveal-zoom">
-
-            <div class="skill-card-header">
-                <span class="skill-number">06</span>
-                <div class="skill-status">
-                    <span class="skill-status-dot"></span><span data-i18n="skills.evolving">IN ENTWICKLUNG</span>
-                </div>
-            </div>
-
-            <h3 data-i18n="skills.problemSolvingTitle">Problemlösung</h3>
-            <p class="skill-description" data-i18n="skills.problemDescription">Zerlegung komplexer Probleme in verständliche Schritte und Entwicklung praktischer Lösungen.</p>
-
-            <div class="skill-divider"></div>
-            <div class="skill-data">
-                <span data-i18n="skills.proficiency">KENNTNISSTAND</span>
-                <strong>55%</strong>
-            </div>
-
-            <div class="skill-bar">
-                <div class="skill-fill" style="--skill-level: 55%;"></div>
-            </div>
-
-            <div class="skill-focus">
-                <span data-i18n="skills.focus">AKTUELLER FOKUS</span>
-                <p data-i18n="skills.problemFocus">Debugging, Codestruktur und selbstständiges Denken</p>
-            </div>
-
-        </article>
-
-    </div>
-
 </section>
 
 <!--------------------- Projects --------------------->
@@ -492,7 +296,7 @@
             <h3>DARIO.exe</h3>
             <span class="project-status"><span class="status-dot"></span><span data-i18n="projects.active">AKTIVE ENTWICKLUNG</span></span>
         </div>
-        
+
         <p class="project-description">
             <span data-i18n="projects.descriptionOne">Ein modernes Entwickler-Portfolio, erstellt mit HTML, CSS und JavaScript.</span>
             <br>
@@ -508,17 +312,15 @@
             <li class="project-tech-tag">CSS</li>
             <li class="project-tech-tag">JavaScript</li>
             <li class="project-tech-tag">Canvas API</li>
-            <li class="project-tech-tag">EmailJS</li>
+            <li class="project-tech-tag">Formspree</li>
         </ul>
         <div class="project-info">
             <div>
                 <span class="project-info-label" data-i18n="projects.currentVersion">LETZTER RELEASE</span>
                 <button
                     type="button"
-                    class="project-info-value project-version-trigger system-decryption-trigger"
-                    aria-label="DARIO.exe Versionsinformation"
-                    data-i18n-aria-label="decryption.triggerLabel">
-                    v1.5
+                    class="project-info-value project-version-trigger system-decryption-trigger" data-site-version>
+                    v1.6
                 </button>
             </div>
             <div>
@@ -527,36 +329,266 @@
         </div>
         <div class="project-actions">
             <a
-                href="https://github.com/MidnightHawkEye"
+                href="https://github.com/MidnightHawkEye/Website-Dario"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="project-action-button">
                 <span data-i18n="projects.viewSource">QUELLCODE ANSEHEN</span>
                 <span class="project-action-arrow" aria-hidden="true">→</span>
             </a>
-            <a href="/de/devlog.html" class="project-action-button">
-                <span data-i18n="projects.viewDevlog">DEVLOG ÖFFNEN</span>
+        </div>
+    </div>
+    <article class="project-card project-card--blackridge" aria-labelledby="blackridge-project-title">
+        <div class="project-header">
+            <h3 id="blackridge-project-title">Blackridge Technical</h3>
+            <span class="project-status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="projects.active">AKTIVE ENTWICKLUNG</span></span>
+        </div>
+        <p class="project-description" data-i18n="projects.blackridgeDescription">Die Website zu meinem PC-Service-Projekt bietet einen Überblick über individuellen PC-Aufbau, Hardwareberatung und PC-Wartung.</p>
+        <ul class="project-tech-list" aria-label="Verwendete Technologien" data-i18n-aria-label="projects.technologies">
+            <li class="project-tech-tag">HTML</li>
+            <li class="project-tech-tag">CSS</li>
+            <li class="project-tech-tag">JavaScript</li>
+        </ul>
+        <div class="project-info">
+            <div>
+                <span class="project-info-label" data-i18n="projects.currentVersion">LETZTER RELEASE</span>
+                <span class="project-info-value">v1.0</span>
+            </div>
+            <div>
+                <span class="project-info-label" data-i18n="projects.status">STATUS</span>
+                <span class="project-info-value" data-i18n="projects.blackridgeStatus">Im Aufbau</span>
+            </div>
+        </div>
+        <div class="project-actions">
+            <a href="https://blackridge-technical.ch/" class="project-action-button">
+                <span data-i18n="projects.blackridgeOpen">WEBSITE ÖFFNEN</span>
                 <span class="project-action-arrow" aria-hidden="true">→</span>
             </a>
         </div>
+    </article>
+    <div class="project-hub reveal-fade-up">
+        <div>
+            <h3 data-i18n="projects.hubTitle">Weitere Projekte entdecken</h3>
+            <p data-i18n="projects.hubDescription">Alle meine Websites und digitalen Projekte an einem Ort.</p>
+        </div>
+        <a class="project-hub-link" href="/links/">
+            <span data-i18n="projects.hubLink">Alle Websites entdecken</span>
+            <span aria-hidden="true">↗</span>
+        </a>
     </div>
-    <div class="project-terminal" data-i18n="projects.mission">&gt; Aktuelle Mission: Realisierung von Blackridge Technical – Version 1.0</div>
-    <div class="project-actions">
-        <a href="https://blackridge-technical.ch/" class="project-action-button">
-            <span>Blackridge Technical</span>
+    <div class="project-terminal" data-i18n="projects.mission">&gt; Aktuelle Mission: Vorbereitung auf das berufsbegleitende Studium zum Techniker HF Elektrotechnik ab April 2027.</div>
+    <aside class="project-devlog" aria-labelledby="project-devlog-title">
+        <div>
+            <h3 id="project-devlog-title" data-i18n="nav.devlog">Devlog</h3>
+            <p data-i18n="projects.devlogIntro">Hier sammle ich, was ich beim Entwickeln von DARIO.exe, Blackridge Technical und weiteren Projekten lerne.</p>
+        </div>
+        <a href="/de/devlog.html" class="project-action-button">
+            <span data-i18n="projects.viewDevlog">DEVLOG ÖFFNEN</span>
             <span class="project-action-arrow" aria-hidden="true">→</span>
         </a>
+    </aside>
+</section>
+
+<!--------------------- Skills --------------------->
+
+<section id="skills" class="section">
+
+    <div class="section-heading reveal-fade-up">
+        <p class="section-label" data-i18n="skills.label">SYSTEMANALYSE</p>
+        <h2 data-i18n="skills.heading">SYSTEMKOMPETENZEN</h2>
+    </div>
+
+    <div class="skills-grid">
+        <article class="skill-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number" aria-hidden="true">01</span>
+                <div class="skill-status">
+                    <span class="skill-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="skills.automation.status">BERUFSERFAHRUNG</span>
+                </div>
+            </div>
+            <h3 data-i18n="skills.automation.title">Industrieautomation</h3>
+            <p class="skill-description" data-i18n="skills.automation.description">Steuerungs- und Regelungstechnik, Prozessautomation, Mess- und Sensortechnik sowie systematische Fehlerdiagnose an industriellen Anlagen.</p>
+            <ul class="skill-tags" role="list">
+                <li data-i18n="skills.automation.tag1">Prozessautomation</li>
+                <li data-i18n="skills.automation.tag2">Mess- und Regeltechnik</li>
+                <li data-i18n="skills.automation.tag3">Sensorik</li>
+                <li data-i18n="skills.automation.tag4">Fehlerdiagnose</li>
+            </ul>
+        </article>
+
+        <article class="skill-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number" aria-hidden="true">02</span>
+                <div class="skill-status">
+                    <span class="skill-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="skills.frontend.status">KI-GESTÜTZTE PROJEKTPRAXIS</span>
+                </div>
+            </div>
+            <h3 data-i18n="skills.frontend.title">Web- &amp; Frontend-Entwicklung</h3>
+            <p class="skill-description" data-i18n="skills.frontend.description">Konzeption und Umsetzung moderner, responsiver Websites mit HTML, CSS und JavaScript. Gestaltung interaktiver Benutzeroberflächen, Animationen und nutzerfreundlicher Web-Erlebnisse – unter Einsatz KI-gestützter Entwicklungswerkzeuge. Codex unterstützt die Umsetzung erheblich. Konzeption, Gestaltung, Anforderungsdefinition, Tests und iterative Weiterentwicklung gehören zu meiner Projektarbeit.</p>
+            <ul class="skill-tags" role="list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+                <li>UI/UX</li>
+                <li>Codex</li>
+            </ul>
+        </article>
+
+        <article class="skill-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number" aria-hidden="true">03</span>
+                <div class="skill-status">
+                    <span class="skill-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="skills.cybersecurity.status">IN WEITERBILDUNG</span>
+                </div>
+            </div>
+            <h3 data-i18n="skills.cybersecurity.title">Cybersecurity</h3>
+            <p class="skill-description" data-i18n="skills.cybersecurity.description">Netzwerksicherheit, Linux, Web Security und praktische Sicherheitsanalysen in kontrollierten Lernumgebungen.</p>
+            <ul class="skill-tags" role="list">
+                <li>Linux</li>
+                <li data-i18n="skills.cybersecurity.tag2">Netzwerksicherheit</li>
+                <li>Web Security</li>
+                <li>TryHackMe</li>
+                <li>Security Fundamentals</li>
+            </ul>
+            <a class="skill-link" href="#certificates" data-credentials-count>2 Nachweise ansehen</a>
+        </article>
+
+        <article class="skill-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number" aria-hidden="true">04</span>
+                <div class="skill-status">
+                    <span class="skill-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="skills.ai.status">IM AUFBAU</span>
+                </div>
+            </div>
+            <h3 data-i18n="skills.ai.title">KI &amp; intelligente Automatisierung</h3>
+            <p class="skill-description" data-i18n="skills.ai.description">Einsatz KI-gestützter Entwicklungswerkzeuge, Konzeption von Chatbots und Automatisierung digitaler Arbeitsabläufe.</p>
+            <ul class="skill-tags" role="list">
+                <li data-i18n="skills.ai.tag1">KI-Tools</li>
+                <li>Codex</li>
+                <li>Chatbots</li>
+                <li data-i18n="skills.ai.tag4">Automatisierung</li>
+            </ul>
+        </article>
+
+        <article class="skill-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number" aria-hidden="true">05</span>
+                <div class="skill-status">
+                    <span class="skill-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="skills.infrastructure.status">PRAKTISCHE ERFAHRUNG</span>
+                </div>
+            </div>
+            <h3 data-i18n="skills.infrastructure.title">IT-Infrastruktur &amp; Netzwerke</h3>
+            <p class="skill-description" data-i18n="skills.infrastructure.description">Einrichtung und Konfiguration von Netzwerken, VLANs, Firewalls, Servern, Virtualisierung und NAS-Systemen.</p>
+            <ul class="skill-tags" role="list">
+                <li data-i18n="skills.infrastructure.tag1">Netzwerke</li>
+                <li>VLANs</li>
+                <li>Firewalls</li>
+                <li>Proxmox</li>
+                <li>NAS</li>
+            </ul>
+        </article>
+
+        <article class="skill-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number" aria-hidden="true">06</span>
+                <div class="skill-status">
+                    <span class="skill-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="skills.hardware.status">PRAXIS &amp; PROJEKTE</span>
+                </div>
+            </div>
+            <h3 data-i18n="skills.hardware.title">Hardware &amp; Systemtechnik</h3>
+            <p class="skill-description" data-i18n="skills.hardware.description">PC-Hardware, Systemkonfiguration, Komponentenkompatibilität, Wartung, Upgrades und technische Fehleranalyse.</p>
+            <ul class="skill-tags" role="list">
+                <li data-i18n="skills.hardware.tag1">PC-Hardware</li>
+                <li data-i18n="skills.hardware.tag2">Systemkonfiguration</li>
+                <li data-i18n="skills.hardware.tag3">Wartung</li>
+                <li>Upgrades</li>
+            </ul>
+        </article>
+    </div>
+</section>
+
+<section id="certificates" class="section credentials-section" data-nav-section="skills" aria-labelledby="certificates-title" tabindex="-1">
+    <div class="section-heading reveal-fade-up">
+        <p class="section-label" data-i18n="certificates.label">NACHWEISE &amp; WEITERBILDUNG</p>
+        <h2 id="certificates-title" data-i18n="certificates.heading">ZERTIFIKATE</h2>
+        <p class="skill-description" data-i18n="certificates.intro">Dokumentierte Lernfortschritte, abgeschlossene Kurse und technische Qualifikationen.</p>
+    </div>
+    <div class="skills-grid">
+        <!-- certificates:start -->
+        <article class="skill-card credential-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number">TryHackMe</span>
+                <span class="skill-status">Prüfungsbasierte Zertifizierung</span>
+            </div>
+            <img class="credential-preview" src="../assets/certificates/tryhackme-sec0.webp" width="900" height="580" loading="lazy" decoding="async" alt="">
+            <h3>SEC0 – Pre Security Certification</h3>
+            <p class="credential-meta">Ausgestellt <time datetime="2026-04-29">29. April 2026</time></p>
+            <p class="skill-description">Erfolgreich absolvierte SEC0-Zertifizierungsprüfung von TryHackMe mit Schwerpunkt auf grundlegenden Cybersecurity-Kenntnissen und praktischen Sicherheitskompetenzen.</p>
+            <a class="skill-link" href="../assets/certificates/tryhackme-sec0.pdf" target="_blank" rel="noopener noreferrer" aria-label="Zertifikat ansehen – SEC0 – Pre Security Certification">Zertifikat ansehen</a>
+        </article>
+        <article class="skill-card credential-card reveal-zoom">
+            <div class="skill-card-header">
+                <span class="skill-number">TryHackMe</span>
+                <span class="skill-status">Abschlussbestätigung eines Lernpfads</span>
+            </div>
+            <img class="credential-preview" src="../assets/certificates/tryhackme-pre-security.webp" width="900" height="638" loading="lazy" decoding="async" alt="">
+            <h3>Pre Security Learning Path</h3>
+            <p class="credential-meta">Abgeschlossen <time datetime="2026-04-26">26. April 2026</time> · 19 Stunden und 10 Minuten</p>
+            <p class="skill-description">Erfolgreich abgeschlossener Pre-Security-Lernpfad von TryHackMe mit Grundlagen der IT- und Cybersicherheit.</p>
+            <a class="skill-link" href="../assets/certificates/tryhackme-pre-security.pdf" target="_blank" rel="noopener noreferrer" aria-label="Zertifikat ansehen – Pre Security Learning Path">Zertifikat ansehen</a>
+        </article>
+        <!-- certificates:end -->
+    </div>
+</section>
+
+<section id="education" class="section education-section" data-nav-section="skills" aria-labelledby="education-title">
+    <div class="section-heading reveal-fade-up">
+        <p class="section-label">LEARNING ROADMAP / 2027+</p>
+        <h2 id="education-title" data-i18n="education.heading">AUSBILDUNG &amp; ENTWICKLUNG</h2>
+        <p class="skill-description" data-i18n="education.intro">Meine nächsten Schritte in der technischen und persönlichen Weiterbildung.</p>
+    </div>
+    <div class="skills-grid">
+        <article class="skill-card education-card reveal-fade-up">
+            <div class="skill-card-header">
+                <svg class="education-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M2 9l10-5 10 5-10 5-10-5zM6 11v5c4 3 8 3 12 0v-5m4-2v6"/>
+                </svg>
+                <span class="skill-status" data-i18n="education.hf.status">GEPLANT</span>
+            </div>
+            <h3 data-i18n="education.hf.title">Techniker HF Elektrotechnik</h3>
+            <p class="skill-description" data-i18n="education.hf.description">Geplanter Beginn des berufsbegleitenden Studiums zum dipl. Techniker HF Elektrotechnik mit ergänzender Projektleiter-Qualifikation.</p>
+            <div class="education-details">
+                <p data-i18n="education.hf.start">Geplanter Studienbeginn: April 2027</p>
+            </div>
+        </article>
+        <article class="skill-card education-card reveal-fade-up">
+            <div class="skill-card-header">
+                <svg class="education-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M12 3l8 4v5c0 5-4 8-8 10-4-2-8-5-8-10V7l8-4z"/>
+                    <path d="M9 12l2 2 4-4"/>
+                </svg>
+                <span class="skill-status" data-i18n="education.cyber.status">FORTLAUFEND</span>
+            </div>
+            <h3>Cybersecurity</h3>
+            <p class="skill-description" data-i18n="education.cyber.description">Selbstorganisierte Weiterbildung in Cybersecurity mit Schwerpunkt auf Netzwerksicherheit, Linux, Web Security und praktischen Sicherheitsanalysen.</p>
+            <p class="skill-description" data-i18n="education.cyber.practice">Praktisches Lernen mit TryHackMe und weiteren Lernressourcen – ergänzt durch Zertifizierungen und eigene Übungen.</p>
+            <div class="education-details">
+                <p data-i18n="education.cyber.focus">Praktisches Lernen &amp; Zertifizierungen</p>
+                <a class="skill-link" href="#certificates" data-i18n="education.cyber.link">Zertifikate ansehen →</a>
+            </div>
+        </article>
     </div>
 </section>
 
 <!--------------------- Contact --------------------->
 
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script>
-    if (typeof emailjs !== "undefined") {
-        emailjs.init("D5nlmTR93lnLoD6jw");
-    }
-</script>
 <section id="contact" class="section contact-section">
     <div class="section-heading reveal-fade-up">
         <p class="section-label" data-i18n="contact.label">SICHERE VERBINDUNG</p>
@@ -572,13 +604,16 @@
         </div>
         <br>
     </div>
-    <form id="contact-form" class="contact-form reveal-blur">
+    <p id="contact-fallback">
+        <a href="mailto:dario.werner.hasler@gmail.com" data-i18n="contact.fallback">Per E-Mail kontaktieren</a>
+    </p>
+    <form id="contact-form" class="contact-form reveal-blur" action="https://formspree.io/f/xjywdqwy" method="post" hidden>
         <!-- Honeypot vs Bots -->
         <div class="honeypot" aria-hidden="true">
             <label for="website" data-i18n="contact.honeypot">Dieses Feld leer lassen</label>
             <input
                 type="text"
-                name="website"
+                name="_gotcha"
                 id="website"
                 tabindex="-1"
                 autocomplete="off"
@@ -619,10 +654,12 @@
             ></textarea>
         </div>
         <button type="submit" class="contact-button" data-i18n="contact.submit">&gt; ÜBERTRAGUNG STARTEN</button>
+        <a class="contact-privacy-link" href="/de/privacy.html" data-i18n="footer.privacy">Datenschutzerklärung</a>
     </form>
     <br>
     <div
         id="form-status"
+        hidden
         class="reveal-blur"
         data-i18n="contact.awaiting"
         role="status"
@@ -630,6 +667,7 @@
         aria-atomic="true"
         >&gt; Warte auf sichere Verbindung...</div>
 </section>
+</main>
 
 <!--------------------- Return Button --------------------->
 
@@ -647,17 +685,16 @@
 
 <footer class="site-footer">
     <p data-i18n="footer.rights">© 2026 Dario Hasler. Alle Rechte vorbehalten.</p>
-    <p class="footer-links">
+    <p class="footer-links footer-links--with-hub">
         <a href="/de/devlog.html" data-i18n="footer.devlog">Devlog</a>
-        <span aria-hidden="true"> • </span>
-        <a href="/de/privacy.html" data-i18n="footer.privacy">Datenschutzerklärung</a>
+        <span><span aria-hidden="true"> • </span><a href="/links/" data-i18n="footer.hub">Projekt-Hub</a></span>
+        <span><span aria-hidden="true"> • </span><a href="/de/privacy.html" data-i18n="footer.privacy">Datenschutzerklärung</a></span>
+        <span><span aria-hidden="true"> • </span><a href="/impressum/" data-i18n="footer.imprint">Impressum</a></span>
     </p>
     <button
         type="button"
-        class="footer-version system-decryption-trigger"
-        aria-label="DARIO.exe Versionsinformation"
-        data-i18n-aria-label="decryption.triggerLabel">
-        DARIO.exe v1.5
+        class="footer-version system-decryption-trigger" data-site-version>
+        DARIO.exe v1.6
     </button>
 </footer>
 

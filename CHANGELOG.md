@@ -4,9 +4,28 @@ All notable changes to DARIO.exe are documented in this file.
 
 ---
 
-## [Unreleased]
+## [1.6.0] – DARIO.exe v1.6 (prepared for release)
 
-No unreleased changes yet.
+### Added
+
+- Added two TryHackMe credentials with PDF links, distinguishing the SEC0 exam from the Pre Security Learning Path completion certificate.
+- Added Education & Development for the planned part-time electrical engineering studies and ongoing cybersecurity learning.
+- Added the project hub at `/links/` and linked it from the portfolio projects and footer.
+
+### Changed
+
+- Reorganised System Capabilities into six skill areas and linked cybersecurity skills to the credential section.
+- Updated the Current Project and Current Focus cards with Blackridge Technical v1.0 and cybersecurity, and linked Blackridge Technical to its own domain.
+- Made the DEVLOG overview project-wide, with project and entry counts derived from the documented entries at build time.
+- Centralised the current DARIO.exe version for static page labels and the README in the localisation build.
+
+### Fixed
+
+
+- Improved keyboard and no-JavaScript navigation and contact access.
+- Switched the contact form to Formspree with duplicate-submission protection, status messages and a direct email fallback.
+- Refreshed the seasonal calendar when returning to a page and added date-boundary coverage.
+- Optimised the portfolio portrait and corrected the source-code link.
 
 ---
 

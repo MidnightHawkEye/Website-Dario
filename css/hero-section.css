@@ -162,6 +162,7 @@
 /*--------------------- Hero Button ---------------------*/
 
 .hero-button {
+    display: inline-block;
     min-width: 290px;
     padding: 13px 34px;
     border: 1px solid rgba(var(--color-accent-rgb), 0.4);
@@ -171,6 +172,8 @@
     font-family: monospace;
     font-size: 1.05rem;
     letter-spacing: 1px;
+    text-align: center;
+    text-decoration: none;
     cursor: pointer;
     opacity: 0;
     transform: translateY(20px);
@@ -183,10 +186,16 @@
         box-shadow 0.35s ease;
 }
 
-.hero-button.show {
+.hero-button.show,
+html:not(.js-motion) .hero-button {
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;
+}
+
+html:not(.js-motion) .hero-motto {
+    opacity: 1;
+    transform: none;
 }
 
 @keyframes heroStatusPulse {

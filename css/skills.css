@@ -22,7 +22,6 @@
 
 .skill-card {
     position: relative;
-    min-height: 390px;
     padding: 28px;
     overflow: hidden;
     border: 1px solid rgba(var(--color-accent-rgb), 0.28);
@@ -73,11 +72,13 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 26px;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
 }
 
 .skill-number {
-    color: var(--color-text-dark);
+    color: var(--color-text-muted);
     font-family: monospace;
     font-size: 0.8rem;
     letter-spacing: 2px;
@@ -115,6 +116,12 @@
     }
 }
 
+.skill-card h3,
+.skill-description {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+}
+
 .skill-card h3 {
     margin-bottom: 14px;
     color: var(--color-white);
@@ -122,105 +129,136 @@
 }
 
 .skill-description {
-    min-height: 82px;
     color: var(--color-text-muted);
     line-height: 1.7;
 }
 
-.skill-divider {
-    width: 100%;
-    height: 1px;
-    margin: 25px 0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(var(--color-accent-rgb), 0.55),
-            rgba(var(--color-accent-rgb), 0)
-        );
-}
-
-/*--------------------- Proficiency ---------------------*/
-
-.skill-data {
+.skill-tags {
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-tags li {
+    padding: .3rem .55rem;
+    border: 1px solid rgba(var(--color-accent-rgb), .38);
+    border-radius: .25rem;
+    color: var(--color-text-light);
+    font: .82rem/1.4 monospace;
+}
+
+.skill-link {
+    display: inline-flex;
     align-items: center;
-    margin-bottom: 12px;
-    font-family: monospace;
+    min-height: 44px;
+    margin-top: .55rem;
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: .25em;
 }
 
-.skill-data span,
-.skill-focus span {
-    color: #777;
-    font-size: 0.72rem;
-    letter-spacing: 1.5px;
+.skill-link:focus-visible,
+#certificates:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
 }
 
-.skill-data strong {
+#certificates {
+    min-height: 0;
+    padding-block-start: clamp(3rem, 7vw, 6rem);
+    scroll-margin-top: 6rem;
+}
+
+.credentials-section .section-heading p:last-child {
+    margin-top: .75rem;
+}
+
+.credential-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.credential-card .skill-description {
+    flex: 1;
+}
+
+.credential-preview {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 900 / 638;
+    object-fit: contain;
+    object-position: center top;
+    margin: 0 0 1rem;
+    background: #101620;
+}
+
+.credential-meta {
+    margin: .2rem 0 .65rem;
+    color: var(--color-text-light);
+    font-size: .9rem;
+}
+
+.education-section.section {
+    min-height: 0;
+    padding-block: 0;
+}
+
+.education-section .section-heading {
+    margin-bottom: 1.75rem;
+}
+
+.education-section .section-heading h2 + p,
+.education-card .skill-description + .skill-description {
+    margin-top: .75rem;
+}
+
+.education-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.education-icon {
+    width: 1.5rem;
+    height: 1.5rem;
     color: var(--color-accent);
 }
 
-.skill-bar {
-    width: 100%;
-    height: 8px;
-    overflow: hidden;
-    border: 1px solid rgba(var(--color-accent-rgb), 0.35);
-    border-radius: 20px;
-    background: rgba(0, 0, 0, 0.7);
-}
-
-.skill-fill {
-    width: var(--skill-level);
-    height: 100%;
-    border-radius: inherit;
-    background:
-        linear-gradient(
-            90deg,
-            #00a85a,
-            var(--color-accent)
-        );
-    box-shadow:
-        0 0 10px rgba(var(--color-accent-rgb), 0.75);
-    transition: width 2s ease;
-}
-
-.js-motion .skill-fill {
-    width: 0;
-}
-
-.js-motion .skill-fill.motion-visible {
-    width: var(--skill-level);
-}
-
-html.motion-reduced.js-motion .skill-fill {
-    width: var(--skill-level);
-}
-
-.skill-focus {
-    margin-top: 24px;
-}
-
-.skill-focus p {
-    margin-top: 8px;
+.education-details {
+    margin-top: auto;
+    padding-top: 1rem;
     color: var(--color-text-light);
-    font-size: 0.9rem;
-    line-height: 1.5;
+    overflow-wrap: anywhere;
 }
 
-/*==================================================
-                    MOBILE
-==================================================*/
+.education-details .skill-link {
+    margin-top: 0;
+}
 
 @media (max-width: 900px) {
     .skills-grid {
         grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
-    .skill-card {
-        min-height: auto;
+    #skills {
+        min-height: 0;
+        padding-block: 2.75rem 2rem;
+        scroll-margin-top: 4.5rem;
     }
 
-    .skill-description {
-        min-height: auto;
+    #certificates {
+        padding-block: 2rem;
+    }
+
+    :is(#skills, #certificates, #education) .section-heading {
+        margin-bottom: 1.25rem;
+    }
+
+    :is(#skills, #certificates, #education) .skill-card {
+        padding: 1.125rem;
     }
 }

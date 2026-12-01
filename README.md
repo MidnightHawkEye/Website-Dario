@@ -14,10 +14,14 @@ The website includes animated sections, interactive navigation, project cards, s
 
 ## Development Status
 
-The latest released version is **v1.5**, released on August 30, 2026. This
-Winter Update adds one centralized December mode, responsive snow for both
-visual eras, seasonal interface details and verified reduced-motion and
-performance safeguards.
+Current website version: **v1.6**
+
+Release details and publication status are recorded in [CHANGELOG.md](CHANGELOG.md).
+The localisation build updates the DARIO.exe version in the portfolio, Privacy Policy and this README.
+Blackridge Technical has its own version, recorded separately on its portfolio card. The project hub has no release version.
+The v1.5 Winter Update was released on August 30, 2026. It introduced one centralized
+December mode, responsive snow for both visual eras, seasonal interface details and
+verified reduced-motion and performance safeguards.
 
 
 
@@ -31,7 +35,7 @@ performance safeguards.
 - Animated skill bars using native CSS and JavaScript
 - Interactive project cards with GitHub links
 - Responsive layout for desktop, tablet and mobile devices
-- Contact terminal powered by EmailJS
+- Contact terminal powered by Formspree
 - Spam protection for repeated contact form submissions
 - Return-to-system button with animated status messages
 - Matrix-style background animation
@@ -218,7 +222,7 @@ Website-Dario/
 
 ## Quality Reports
 
-The current v1.5 development audit, historical measurements, animation
+The v1.5 development audit, historical measurements, animation
 comparison and report evidence are documented in
 [LIGHTHOUSE.md](LIGHTHOUSE.md). On August 25, 2026, all four Desktop states
 (2026/1998 with winter on/off) scored 100 for Performance, Accessibility,
@@ -229,9 +233,8 @@ checks are documented separately instead of being estimated.
 
 ## DEVLOG
 
-The milestone-based DEVLOG documents how DARIO.exe developed from the project
-start through the currently documented releases. Entries are displayed with
-the newest milestone first and are available in both languages:
+The DEVLOG brings together milestones and practical lessons from DARIO.exe
+and Blackridge Technical. The newest entry appears first in both languages.
 
 - [English DEVLOG](devlog.html)
 - [German DEVLOG](de/devlog.html)
@@ -242,7 +245,7 @@ instead of recording every small daily change.
 ### Adding future entries
 
 New milestone entries are added to `devlog.html`. A commented HTML
-template for version 1.6 and later entries is included directly below
+template for project milestones is included directly below
 the current timeline. Matching German and English text keys are stored
 centrally in `js/i18n.js`.
 
@@ -274,13 +277,13 @@ web browser. Using a local development server is recommended.
 ### Requirements
 
 - A modern web browser
-- An internet connection for EmailJS contact-form delivery
+- An internet connection for Formspree contact-form delivery
 - Visual Studio Code with Live Server is recommended
 
 ### Contact Form
 
-The contact form uses EmailJS. A valid EmailJS public key,
-service ID and template ID are required for message delivery.
+The contact form posts to the DARIO.exe Formspree endpoint configured as the form's
+action in `index.html`. Run `node scripts/build-localized-pages.cjs` after changing it.
 
 ## Technologies and Libraries
 
@@ -295,7 +298,7 @@ service ID and template ID are required for message delivery.
 - **CSS animations and transitions** – Native interface motion and visual feedback
 - **Intersection Observer API** – Scroll-based animation triggers
 - **Canvas API** – Matrix and particle effects
-- **EmailJS** – Contact form message delivery
+- **Formspree** – Contact form message delivery
 
 No external animation library is required.
 

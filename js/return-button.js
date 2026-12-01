@@ -125,30 +125,19 @@ async function runReturnToSystemSequence() {
 ==================================================*/
 
 function waitForPageTop() {
-
     return new Promise((resolve) => {
-
+        const deadline = performance.now() + 1500;
         const topCheckIntervalId = setInterval(() => {
-
-            if (
-                prefersReducedMotion() &&
-                window.scrollY > topPositionTolerancePx
-            ) {
-                window.scrollTo({
-                    top: 0,
-                    behavior: "auto"
-                });
+            if (window.scrollY > topPositionTolerancePx) {
+                if (!prefersReducedMotion() && performance.now() < deadline) {
+                    return;
+                }
+                window.scrollTo({ top: 0, behavior: "instant" });
             }
-
-            if (window.scrollY <= topPositionTolerancePx) {
-                clearInterval(topCheckIntervalId);
-                resolve();
-            }
-
+            clearInterval(topCheckIntervalId);
+            resolve();
         }, scrollCheckIntervalMs);
-
     });
-
 }
 
 

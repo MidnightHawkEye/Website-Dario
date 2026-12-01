@@ -1,7 +1,8 @@
-/*--------------------- EmailJS ---------------------*/
+/*--------------------- Contact form ---------------------*/
 
 const contactFormElement = document.getElementById("contact-form");
 const formStatusElement = document.getElementById("form-status");
+const directContactLink = document.getElementById("contact-fallback");
 const contactSubmitButtonElement =
     contactFormElement?.querySelector(".contact-button");
 
@@ -36,12 +37,16 @@ function setSubmitButtonText(messageKey) {
 
 /*--------------------- Contact Form ---------------------*/
 
-if (contactFormElement) {
+if (contactFormElement && contactSubmitButtonElement && formStatusElement && directContactLink &&
+    /^https:\/\/formspree\.io\/f\/[a-z0-9]+$/.test(contactFormElement.action)) {
     contactFormElement.addEventListener("submit", async function (event) {
         event.preventDefault();
 
         const honeypot = document.getElementById("website");
         const submitButton = contactSubmitButtonElement;
+        if (submitButton.disabled) {
+            return;
+        }
 
         /*--------------------- Honeypot Check ---------------------*/
 
@@ -68,29 +73,31 @@ if (contactFormElement) {
             return;
         }
 
-        /*--------------------- EmailJS Availability ---------------------*/
-
-        if (
-            typeof emailjs === "undefined" ||
-            typeof emailjs.sendForm !== "function"
-        ) {
-            setFormStatus("contact.unavailable");
-            setSubmitButtonText("contact.retry");
-            return;
-        }
-
         /*--------------------- Transmission Start ---------------------*/
 
         submitButton.disabled = true;
         setSubmitButtonText("contact.transmitting");
-        setFormStatus("contact.encrypting");
+        setFormStatus("contact.sending");
 
         try {
-            await emailjs.sendForm(
-                "service_rqtw9ef",
-                "template_8nufkke",
-                contactFormElement
-            );
+            const response = await fetch(contactFormElement.action, {
+                method: "POST",
+                body: new FormData(contactFormElement),
+                headers: { Accept: "application/json" },
+                redirect: "error",
+                signal: AbortSignal.timeout(15000)
+            });
+            if (response.status === 429) {
+                setFormStatus("contact.rateLimited");
+                submitButton.disabled = false;
+                setSubmitButtonText("contact.retry");
+                directContactLink.hidden = false;
+                return;
+            }
+            if (!response.ok) {
+                throw new Error("Formspree did not accept the submission");
+            }
+            directContactLink.hidden = true;
 
             lastSubmit = Date.now();
 
@@ -105,19 +112,24 @@ if (contactFormElement) {
                 setFormStatus("contact.awaiting");
             }, formResetDelayMs);
 
-        } catch (error) {
-            console.error("EmailJS error:", error);
+        } catch {
 
             const errorMessageKey = navigator.onLine
                 ? "contact.failed"
                 : "contact.connectionLost";
 
             setFormStatus(errorMessageKey);
+            directContactLink.hidden = false;
 
             submitButton.disabled = false;
             setSubmitButtonText("contact.retry");
         }
     });
+
+    contactFormElement.hidden = false;
+    formStatusElement.hidden = false;
+
+    directContactLink.hidden = true;
 }
 
 

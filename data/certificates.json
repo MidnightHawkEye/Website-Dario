@@ -1,0 +1,40 @@
+[
+  {
+    "asset": "tryhackme-sec0",
+    "title": "SEC0 – Pre Security Certification",
+    "issuer": "TryHackMe",
+    "date": "2026-04-29",
+    "previewHeight": 580,
+    "en": {
+      "kind": "Exam-based certification",
+      "dateLabel": "Issued",
+      "description": "Passed the TryHackMe SEC0 exam, which assesses foundational cybersecurity knowledge and practical security skills."
+    },
+    "de": {
+      "kind": "Prüfungsbasierte Zertifizierung",
+      "dateLabel": "Ausgestellt",
+      "description": "Erfolgreich absolvierte SEC0-Zertifizierungsprüfung von TryHackMe mit Schwerpunkt auf grundlegenden Cybersecurity-Kenntnissen und praktischen Sicherheitskompetenzen."
+    },
+    "previewWidth": 900
+  },
+  {
+    "asset": "tryhackme-pre-security",
+    "title": "Pre Security Learning Path",
+    "issuer": "TryHackMe",
+    "date": "2026-04-26",
+    "previewHeight": 638,
+    "en": {
+      "kind": "Certificate of Completion",
+      "dateLabel": "Completed",
+      "duration": "19 hours and 10 minutes",
+      "description": "Completed the TryHackMe Pre Security learning path covering the foundations of IT and cybersecurity."
+    },
+    "de": {
+      "kind": "Abschlussbestätigung eines Lernpfads",
+      "dateLabel": "Abgeschlossen",
+      "duration": "19 Stunden und 10 Minuten",
+      "description": "Erfolgreich abgeschlossener Pre-Security-Lernpfad von TryHackMe mit Grundlagen der IT- und Cybersicherheit."
+    },
+    "previewWidth": 900
+  }
+]
