@@ -244,3 +244,11 @@ gespeichert und hier verlinkt werden.
 - Desktop: Pfad zum HTML- und JSON-Bericht
 - Mobile: Pfad zum HTML- und JSON-Bericht
 ```
+
+## SEO- und Performance-Historie
+
+| Datum | Projektversion | Kritische Befunde | Wichtige offene Punkte | Bericht |
+| --- | --- | --- | --- | --- |
+| 02.12.2026 | v1.6 | 0 im geprüften Umfang | Öffentliches HTML-Messarchiv, CSP, mobiler LCP | [Technischer Audit und SEO](seo-audit-2026-12-02/SEO-Performance-Audit.md) |
+
+Der technische Stand vom November ist in [WEBSITE-AUDIT.md](WEBSITE-AUDIT.md) dokumentiert. Die Originalmessungen vom August bleiben in den bestehenden Archivordnern.
