@@ -95,6 +95,7 @@ function translateAttributes(html, translations) {
         "data-i18n-aria-label": "aria-label",
         "data-i18n-aria-valuetext": "aria-valuetext",
         "data-i18n-alt": "alt",
+        "data-i18n-href": "href",
         "data-i18n-content": "content"
     };
 
@@ -112,7 +113,7 @@ function translateAttributes(html, translations) {
             }
 
             const targetPattern = new RegExp(
-                `\\b${targetAttribute}="[^"]*"`,
+                `(?<=\\s)${targetAttribute}="[^"]*"`,
                 "i"
             );
 
