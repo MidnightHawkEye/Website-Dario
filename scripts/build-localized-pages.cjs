@@ -23,6 +23,7 @@ const pageConfigurations = [
         output: "devlog.html",
         germanUrl: "https://dario-exe.ch/de/devlog.html",
         linkReplacements: [
+            ['href="/legal-notice/"', 'href="/impressum/"'],
             ['href="./index.html#', 'href="/de/#'],
             ['href="./index.html"', 'href="/de/"'],
             ['href="./devlog.html"', 'href="/de/devlog.html"'],
@@ -36,7 +37,8 @@ const pageConfigurations = [
         linkReplacements: [
             ['href="/legal-notice/"', 'href="/impressum/"'],
             ['href="./index.html"', 'href="/de/"'],
-            ['href="./devlog.html"', 'href="/de/devlog.html"']
+            ['href="./devlog.html"', 'href="/de/devlog.html"'],
+            ['href="./privacy.html"', 'href="/de/privacy.html"']
         ]
     }
 ];
@@ -284,8 +286,9 @@ function buildGermanPage(configuration, translations) {
     fs.writeFileSync(outputPath, html, "utf8");
 }
 
-// Update the English source labels before generating the static German pages.
-for (const { source } of pageConfigurations) {
+// Keep the version labels on the source pages and legal notices in sync.
+const versionedPages = [...pageConfigurations.map(({ source }) => source), "legal-notice/index.html", "impressum/index.html"];
+for (const source of versionedPages) {
     const sourcePath = path.join(projectRoot, source);
     const html = fs.readFileSync(sourcePath, "utf8");
     const updated = html.replace(

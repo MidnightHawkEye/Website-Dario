@@ -53,14 +53,9 @@
 <script src="js/i18n.js?v=1.5.15" defer></script>
 <script src="js/era-switcher.js?v=1.4.6" defer></script>
 <script src="js/winter-preview.js?v=1.5.8" defer></script>
+    <link rel="stylesheet" href="/css/cookie-consent.css">
+    <script src="/js/cookie-consent.js" defer></script>
 </head>
-
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KC8KFPXJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
 <body class="privacy-body">
 
@@ -81,7 +76,7 @@
                 <h1 data-i18n="privacy.heading">Privacy Policy</h1>
 
                 <p class="privacy-updated" data-i18n="privacy.updated">
-                    Last updated: December 8, 2026
+                    Last updated: December 12, 2026
                 </p>
             </header>
 
@@ -226,20 +221,29 @@
             <section>
                 <h2 data-i18n="privacy.cookies.title">6. Cookies and analytics</h2>
 
-                <p data-i18n="privacy.cookies.first">
-                    This website does not use its own analytics tools,
-                    advertising trackers or marketing pixels.
-                </p>
+                <p data-i18n="privacy.cookies.storage">The website saves your language and theme preferences and your Google Analytics choice in local storage on your device.</p>
 
-                <p data-i18n="privacy.cookies.storage">
-                    The site saves your language and theme choices in local storage on your device.
-                </p>
+                <p data-i18n="privacy.cookies.external">External providers may process technical connection data as described in this Privacy Policy.</p>
 
-                <p data-i18n="privacy.cookies.second">
-                    DARIO.exe does not intentionally place its own
-                    cookies on your device. External service providers
-                    may process technical connection data as described
-                    in this Privacy Policy.
+                <h3 id="google-analytics" data-i18n="privacy.cookies.analyticsTitle">Google Analytics 4</h3>
+
+                <p data-i18n="privacy.cookies.provider">Dario Hasler is responsible for using Google Analytics on this website. Google Analytics 4 is a web analytics service from Google. Google identifies Google Ireland Limited, based in Dublin, as its provider for Switzerland.</p>
+
+                <p data-i18n="privacy.cookies.data">Website analytics helps show which pages are used. It may process page views, timestamps, browser and device details, a cookie identifier and an approximate location. Google uses the IP address to determine location and states that GA4 does not log or store individual IP addresses. The website does not send contact form entries for this analysis.</p>
+
+                <p data-i18n="privacy.cookies.consent">Google Analytics only loads after voluntary consent. The website remains available without consent. Where applicable, the legal basis is Article 6(1)(a) GDPR. Applicable cookie rules also govern storage on your device, including Article 45c(b) of the Swiss Telecommunications Act in Switzerland.</p>
+
+                <p data-i18n="privacy.cookies.duration">After consent, Google Analytics may store the _ga and _ga_&lt;ID&gt; cookies to distinguish visitors and sessions. The website sets a lifetime of up to 180 days. Saved consent expires after 180 days. A rejection remains in the browser until you change it or clear the site's data.</p>
+
+                <p data-i18n="privacy.cookies.withdrawal">You can review and change your choice at any time via ‘Cookie settings’ in the footer. Withdrawing consent stops further measurement. The website removes analytics cookies where the browser allows it. Withdrawal does not undo processing that has already taken place.</p>
+
+                <p data-i18n="privacy.cookies.retention">In this GA4 property, event data is retained for 2 months and user data for 14 months. New activity resets the retention period for the affected user data. Cookie lifetimes are separate. These settings apply to user- and event-level data in GA4. They generally do not affect standard aggregated reports.</p>
+
+                <p data-i18n="privacy.cookies.transfers">Google may process data in the United States and other countries. For covered transfers to certified recipients, Google refers to the Swiss–US or EU–US Data Privacy Framework. Standard contractual clauses may apply depending on the transfer.</p>
+
+                <p class="privacy-links">
+                    <a href="https://policies.google.com/privacy?hl=en" data-i18n-href="privacy.cookies.googleHref0" data-i18n="privacy.cookies.googleLink0">Google Privacy Policy</a><br>
+                    <a href="https://policies.google.com/privacy/frameworks?hl=en" data-i18n-href="privacy.cookies.googleHref1" data-i18n="privacy.cookies.googleLink1">Google on international data transfers</a><br>
                 </p>
             </section>
 
@@ -341,19 +345,23 @@
     </main>
 
     <footer class="site-footer">
-        <p data-i18n="footer.rights">
-            &copy; 2026 Dario Hasler.
-            All rights reserved.
-        </p>
-
-        <p class="footer-links">
-            <a href="./devlog.html" data-i18n="footer.devlog">Devlog</a>
-            <span><span aria-hidden="true"> • </span><a href="/legal-notice/" data-i18n="footer.imprint">Legal Notice</a></span>
-        </p>
-
-        <p class="footer-version" data-site-version>
-            DARIO.exe v1.6
-        </p>
+        <div class="footer-content">
+            <nav class="footer-links footer-navigation" aria-label="Footer navigation" data-i18n-aria-label="footer.navigationLabel">
+                <ul>
+                    <li><a href="./devlog.html" data-i18n="footer.devlog">Devlog</a></li>
+                    <li><a href="/links/" data-i18n="footer.hub">Project Hub</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-links footer-legal" aria-label="Legal information" data-i18n-aria-label="footer.legalLabel">
+                <ul>
+                    <li><a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+                    <li><a href="/legal-notice/" data-i18n="footer.imprint">Legal Notice</a></li>
+                    <li><a href="/privacy.html#google-analytics" data-cookie-settings data-i18n-href="footer.cookieSettingsHref" data-i18n="footer.cookieSettings">Cookie settings</a></li>
+                </ul>
+            </nav>
+            <p class="footer-copyright" data-i18n="footer.rights">&copy; 2026 Dario Hasler. All rights reserved.</p>
+            <p class="footer-version" data-site-version>DARIO.exe v1.6</p>
+        </div>
     </footer>
 
 </body>

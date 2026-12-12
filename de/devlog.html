@@ -55,14 +55,9 @@
     <script src="/js/navigation.js?v=1.2.6" defer></script>
     <script src="/js/progress-bar.js?v=1.2.2" defer></script>
     <script src="/js/winter-preview.js?v=1.5.8" defer></script>
+    <link rel="stylesheet" href="/css/cookie-consent.css">
+    <script src="/js/cookie-consent.js" defer></script>
 </head>
-
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KC8KFPXJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
 <body class="devlog-body">
     <header class="site-header">
@@ -646,12 +641,23 @@
     </main>
 
     <footer class="site-footer">
-        <p data-i18n="footer.rights">© 2026 Dario Hasler. Alle Rechte vorbehalten.</p>
-        <p class="footer-links">
-            <a href="/de/">DARIO.exe</a>
-            <span aria-hidden="true"> • </span>
-            <a href="/de/privacy.html" data-i18n="footer.privacy">Datenschutzerklärung</a>
-        </p>
+        <div class="footer-content">
+            <nav class="footer-links footer-navigation" aria-label="Fussnavigation" data-i18n-aria-label="footer.navigationLabel">
+                <ul>
+                    <li><a href="/de/devlog.html" data-i18n="footer.devlog">Devlog</a></li>
+                    <li><a href="/links/" data-i18n="footer.hub">Projekt-Hub</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-links footer-legal" aria-label="Rechtliche Informationen" data-i18n-aria-label="footer.legalLabel">
+                <ul>
+                    <li><a href="/de/privacy.html" data-i18n="footer.privacy">Datenschutzerklärung</a></li>
+                    <li><a href="/impressum/" data-i18n="footer.imprint">Impressum</a></li>
+                    <li><a href="/de/privacy.html#google-analytics" data-cookie-settings data-i18n-href="footer.cookieSettingsHref" data-i18n="footer.cookieSettings">Cookie-Einstellungen</a></li>
+                </ul>
+            </nav>
+            <p class="footer-copyright" data-i18n="footer.rights">© 2026 Dario Hasler. Alle Rechte vorbehalten.</p>
+            <a href="/de/" class="footer-version" data-site-version>DARIO.exe v1.6</a>
+        </div>
     </footer>
 </body>
 </html>

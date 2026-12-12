@@ -189,14 +189,6 @@ html:not(.js-motion) .project-hub,
     transform: none;
 }
 
-.site-footer .footer-links--with-hub {
-    margin-bottom: .5rem;
-}
-
-.footer-links--with-hub > span {
-    display: inline-block;
-}
-
 /*--------------------- Project Actions ---------------------*/
 
 .project-actions {

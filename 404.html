@@ -42,16 +42,11 @@
 <script src="/js/era-switcher.js?v=1.4.6" defer></script>
     <script src="/js/interaction-effects.js?v=1.4.2" defer></script>
     <script src="/js/winter-preview.js?v=1.5.8" defer></script>
+    <link rel="stylesheet" href="/css/cookie-consent.css">
+    <script src="/js/cookie-consent.js" defer></script>
 </head>
 
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KC8KFPXJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
-<body class="error-page">
+<body class="error-page" data-cookie-error-page>
     <main class="error-terminal">
         <p class="error-status" data-i18n="error404.systemError">SYSTEM ERROR</p>
         <h1 class="error-code">404</h1>
@@ -86,6 +81,7 @@
             data-i18n-href="error404.returnHref">
             &gt; RETURN TO SYSTEM
         </a>
+        <footer class="cookie-error-footer"><a href="/privacy.html#google-analytics" data-cookie-settings data-i18n-href="footer.cookieSettingsHref" data-i18n="footer.cookieSettings">Cookie settings</a></footer>
     </main>
 
 </body>

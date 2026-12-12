@@ -15,6 +15,7 @@
     font-family:monospace;
     cursor:pointer;
     opacity:0;
+    visibility:hidden;
     transform:translateY(20px);
     pointer-events:none;
     transition:
@@ -26,6 +27,7 @@
 
 #return-to-top-button.show{
     opacity:1;
+    visibility:visible;
     transform:translateY(0);
     pointer-events:auto;
 }
@@ -80,12 +82,26 @@
 }
 
 /*==================================================
-        HIDE RETURN BUTTON ON MOBILE
+        RETURN BUTTON IN THE MOBILE FOOTER
 ==================================================*/
 
 @media (max-width: 900px) {
-
     #return-to-top-button {
-        display: none !important;
+        position: static;
+        justify-content: center;
+        max-inline-size: 100%;
+        margin: 14px auto 0;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        pointer-events: auto;
+    }
+
+    #return-status-message {
+        inset-inline: 16px;
+        min-width: 0;
+        width: fit-content;
+        max-width: calc(100% - 32px);
+        margin-inline: auto;
     }
 }

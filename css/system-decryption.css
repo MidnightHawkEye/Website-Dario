@@ -23,7 +23,7 @@
     min-height: 44px;
     align-items: center;
     justify-content: center;
-    margin: -7px auto -15px;
+    margin-block: -13px;
 }
 
 html[data-era="1998"] .system-decryption-trigger {

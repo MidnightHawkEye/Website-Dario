@@ -856,8 +856,19 @@ html[data-era="1998"] .site-footer {
     color: var(--era-retro-ink);
 }
 
-html[data-era="1998"] .site-footer a,
-html[data-era="1998"] .footer-version {
+html[data-era="1998"] .site-footer a {
+    color: var(--era-retro-ink);
+    font-weight: inherit;
+}
+
+html[data-era="1998"] .site-footer .footer-legal a,
+html[data-era="1998"] .site-footer .footer-copyright {
+    color: var(--era-retro-window-dark);
+}
+
+html[data-era="1998"] .site-footer a:hover,
+html[data-era="1998"] .site-footer a:focus-visible,
+html[data-era="1998"] .site-footer .footer-version {
     color: var(--era-retro-title);
 }
 

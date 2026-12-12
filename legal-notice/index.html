@@ -15,14 +15,9 @@
     <meta name="theme-color" content="#000000">
     <link rel="stylesheet" href="/css/global.css?v=1.4.1">
     <link rel="stylesheet" href="/css/privacy.css?v=1.2.1">
+    <link rel="stylesheet" href="/css/cookie-consent.css">
+    <script src="/js/cookie-consent.js" defer></script>
 </head>
-
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KC8KFPXJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
 <body class="privacy-body">
     <main class="privacy-page">
@@ -54,11 +49,24 @@
         </article>
     </main>
     <footer class="site-footer">
-        <p class="footer-links">
-            <a href="/privacy.html">Privacy Policy</a>
-            <span aria-hidden="true"> • </span>
-            <a href="/impressum/" lang="de-CH" hreflang="de-CH">Impressum (Deutsch)</a>
-        </p>
+        <div class="footer-content">
+            <nav class="footer-links footer-navigation" aria-label="Footer navigation">
+                <ul>
+                    <li><a href="/devlog.html">Devlog</a></li>
+                    <li><a href="/links/">Project Hub</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-links footer-legal" aria-label="Legal information">
+                <ul>
+                    <li><a href="/privacy.html">Privacy Policy</a></li>
+                    <li><a href="/legal-notice/">Legal Notice</a></li>
+                    <li><a href="/privacy.html#google-analytics" data-cookie-settings>Cookie settings</a></li>
+                    <li><a href="/impressum/" lang="de-CH" hreflang="de-CH">Impressum (Deutsch)</a></li>
+                </ul>
+            </nav>
+            <p class="footer-copyright">&copy; 2026 Dario Hasler. All rights reserved.</p>
+            <p class="footer-version" data-site-version>DARIO.exe v1.6</p>
+        </div>
     </footer>
 </body>
 </html>

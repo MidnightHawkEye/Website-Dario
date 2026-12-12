@@ -23,15 +23,14 @@ let isReturnToSystemRunning = false;
             SHOW AND HIDE BUTTON
 ==================================================*/
 
-window.addEventListener("scroll", () => {
+function updateReturnButtonVisibility() {
+    returnToTopButtonElement.classList.toggle("show", window.scrollY > returnButtonThresholdPx);
+}
 
-    if (window.scrollY > returnButtonThresholdPx) {
-        returnToTopButtonElement.classList.add("show");
-    } else {
-        returnToTopButtonElement.classList.remove("show");
-    }
-
-});
+window.addEventListener("scroll", updateReturnButtonVisibility, { passive: true });
+window.addEventListener("pageshow", updateReturnButtonVisibility);
+updateReturnButtonVisibility();
+returnToTopButtonElement.addEventListener("click", runReturnToSystemSequence);
 
 
 /*==================================================
@@ -87,6 +86,7 @@ async function runReturnToSystemSequence() {
     }
 
     isReturnToSystemRunning = true;
+    const activatedWithFocus = document.activeElement === returnToTopButtonElement;
 
     try {
 
@@ -100,6 +100,9 @@ async function runReturnToSystemSequence() {
         });
 
         await waitForPageTop();
+        if (activatedWithFocus) {
+            document.querySelector(".site-header .logo")?.focus({ preventScroll: true });
+        }
         await delay(systemReadyDelayMs);
 
         await typeSystemMessage(translate("return.ready"));

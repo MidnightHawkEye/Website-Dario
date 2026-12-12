@@ -137,40 +137,105 @@ form {
 }
 
 .site-footer {
-    padding: 24px 20px;
+    padding: 34px 20px;
     text-align: center;
-    border-top: 1px solid
-        rgba(var(--color-accent-rgb), 0.2);
+    border-top: 1px solid rgba(var(--color-accent-rgb), 0.2);
     background: var(--color-background);
     color: var(--color-text-muted);
     font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.footer-content {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
 }
 
 .site-footer p {
     margin: 0;
 }
 
-.footer-version {
-    margin-top: 8px;
-    color: var(--color-accent);
-    font-family: monospace;
-    font-size: 0.75rem;
-    letter-spacing: 1px;
-    opacity: 0.75;
+.footer-links {
+    display: block;
+    min-inline-size: 0;
 }
 
-.footer-links {
-    margin-top: 8px;
+.footer-links ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-links li {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    max-inline-size: 100%;
+}
+
+.footer-links li + li::before {
+    content: "";
+    inline-size: 3px;
+    block-size: 3px;
+    flex: none;
+    border-radius: 50%;
+    background: currentColor;
 }
 
 .footer-links a {
-    color: var(--color-text-muted);
+    color: inherit;
+    overflow-wrap: anywhere;
     text-decoration: none;
     transition: color 0.25s ease;
 }
 
-.footer-links a:hover {
+.footer-navigation {
+    font-weight: 700;
+}
+
+.footer-navigation a {
+    color: var(--color-text-light);
+}
+
+.footer-legal,
+.footer-copyright {
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.footer-legal :lang(en)[data-cookie-settings] {
+    text-transform: capitalize;
+}
+
+.footer-version {
     color: var(--color-accent);
+    font-family: monospace;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: var(--color-accent);
+    text-shadow: none;
+}
+
+.site-footer a:focus-visible,
+.site-footer button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+@media (max-width: 360px) {
+    .footer-legal li + li::before {
+        display: none;
+    }
 }
 
 /*==================================================

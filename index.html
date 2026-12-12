@@ -86,14 +86,9 @@
 <script src="js/winter-preview.js?v=1.5.8" defer></script>
 
 <noscript><style>#loader { display: none; }</style></noscript>
+    <link rel="stylesheet" href="/css/cookie-consent.css">
+    <script src="/js/cookie-consent.js" defer></script>
 </head>
-
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KC8KFPXJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
 <body class="portfolio-page">
 <a class="skip-link" href="#main-content" data-i18n="nav.skip">Skip to content</a>
@@ -701,33 +696,35 @@
 </section>
 </main>
 
-<!--------------------- Return Button --------------------->
-
-<button id="return-to-top-button" onclick="runReturnToSystemSequence()">
-    ⏏
-    <span data-i18n="return.button">RETURN TO SYSTEM</span>
-</button>
-<div id="return-status-message">
-        <span id="return-status-text"></span>
-        <span class="return-status-cursor">█</span>
-</div>
-
 <canvas id="matrix-canvas"></canvas>
 <canvas id="particle-canvas"></canvas>
 
 <footer class="site-footer">
-    <p data-i18n="footer.rights">&copy; 2026 Dario Hasler. All rights reserved.</p>
-    <p class="footer-links footer-links--with-hub">
-        <a href="./devlog.html" data-i18n="footer.devlog">Devlog</a>
-        <span><span aria-hidden="true"> • </span><a href="/links/" data-i18n="footer.hub">Project Hub</a></span>
-        <span><span aria-hidden="true"> • </span><a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a></span>
-        <span><span aria-hidden="true"> • </span><a href="/legal-notice/" data-i18n="footer.imprint">Legal Notice</a></span>
-    </p>
-    <button
-        type="button"
-        class="footer-version system-decryption-trigger" data-site-version>
-        DARIO.exe v1.6
+    <div class="footer-content">
+        <nav class="footer-links footer-navigation" aria-label="Footer navigation" data-i18n-aria-label="footer.navigationLabel">
+            <ul>
+                <li><a href="./devlog.html" data-i18n="footer.devlog">Devlog</a></li>
+                <li><a href="/links/" data-i18n="footer.hub">Project Hub</a></li>
+            </ul>
+        </nav>
+        <nav class="footer-links footer-legal" aria-label="Legal information" data-i18n-aria-label="footer.legalLabel">
+            <ul>
+                <li><a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+                <li><a href="/legal-notice/" data-i18n="footer.imprint">Legal Notice</a></li>
+                <li><a href="/privacy.html#google-analytics" data-cookie-settings data-i18n-href="footer.cookieSettingsHref" data-i18n="footer.cookieSettings">Cookie settings</a></li>
+            </ul>
+        </nav>
+        <p class="footer-copyright" data-i18n="footer.rights">&copy; 2026 Dario Hasler. All rights reserved.</p>
+        <button type="button" class="footer-version system-decryption-trigger" data-site-version>DARIO.exe v1.6</button>
+    </div>
+    <button type="button" id="return-to-top-button">
+        <span aria-hidden="true">⏏</span>
+        <span data-i18n="return.button">RETURN TO SYSTEM</span>
     </button>
+    <div id="return-status-message">
+        <span id="return-status-text"></span>
+        <span class="return-status-cursor">█</span>
+    </div>
 </footer>
 
 <div
